@@ -1,0 +1,18 @@
+{
+  "keywords": [
+    "chair"
+  ],
+  "location": "Colleyville, TX",
+  "min_price": 10.0,
+  "max_price": 1000.0,
+  "max_distance_miles": 25.0,
+  "conditions": [
+    "new",
+    "like_new",
+    "good"
+  ],
+  "sort_by": "distance",
+  "min_seller_rating": 0.0,
+  "min_seller_reviews": 0,
+  "max_results": 50
+}

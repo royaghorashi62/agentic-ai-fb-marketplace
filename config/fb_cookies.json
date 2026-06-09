@@ -1,0 +1,72 @@
+[
+  {
+    "name": "datr",
+    "value": "3QAaau3J8VzeA7_rRG9rKjyl",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1814649061.079664,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fr",
+    "value": "0eevVfr6Pw88YpPxP..BqGgDd..AAA.0.0.BqGgDd.AWeGSXPOloboBXARL7yH-YZX5gU",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1787865061.084262,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sb",
+    "value": "3QAaandbaEzamEQbxUgNPqiM",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1814649061.084861,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ps_l",
+    "value": "1",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1814649061.406358,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ps_n",
+    "value": "1",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1814649061.406961,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sfiu",
+    "value": "AYiGahkotuo8wfMvhN_6Oe8MlBtmTjNnCrcJXY1_m4x3A05yTqffvCyF9yo2Sc6ZqXXzwtIC7qVLHyM2di1gci8zuOeQjycs5B7ld88A6gu6xWRU_gx1iFc5zlcJNTfkTHXhG70mUd42nXeNoA33_dKyAhH0hGu6MXHISmklnDoXyfekfS89l84WnC6GYBA19ljgWguQZ2nCKd6IWP0IZUeV",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "wd",
+    "value": "1280x720",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1781643245,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]
